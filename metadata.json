@@ -1,0 +1,6 @@
+{
+  "name": "Alderwick Residential",
+  "description": "City-center residential flat agency featuring an interactive neighborhood map, architectural property photography, floor plans, and private viewing bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
